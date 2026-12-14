@@ -38,7 +38,7 @@ When you're building with **Claude Code**, **Codex**, or AgentRouter API tokens,
 Pulse runs as a lightweight, always-on-top desktop widget that sits alongside your IDE or terminal. It monitors AgentRouter availability in the background at a configurable polling interval, updates models and notices automatically, displays reported API-key usage, and shows a local-time countdown for published quota drops.
 
 ### Features
-- **AgentRouter Availability Polling**: Background health and latency benchmarks at configurable intervals directly against `[agentrouter.org](https://agentrouter.org/register?aff=C4sp)`.
+- **AgentRouter Availability Polling**: Background health and latency benchmarks at configurable intervals directly against `https://agentrouter.org/register?aff=C4sp`(https://agentrouter.org/register?aff=C4sp)`.
 - **HTTP 402 Quota Detection**: Instantly recognizes budget pool exhaustion and provides 1-click fallback to uninterrupted models.
 - **Local Timezone Countdown**: Precision countdown tickers to the selected model's current published release times.
 - **Compatible AgentRouter Client Headers**: Uses authentic client identification profiles (`claude-cli/1.0.108`) to ensure seamless interoperability for Claude Code and Codex workflows.
